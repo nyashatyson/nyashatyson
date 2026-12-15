@@ -1,13 +1,13 @@
 # Hi there, I'm Nyasha 👋
 
-🎓 Computer Science & Data Science Student | 🍁 Based in Canada  
-🚀 I build optimization systems and recommender engines - blending software engineering with the power of machine learning.
+🎓 Computer Science & Software Engineering Student | 🍁 Based in Canada  
+🚀 I like building stuff - blending software engineering with the power of machine learning.
 
 ---
 
-## 🎓 Education & Training
+## 🎓 Education
 
-- BSc in Computer Science – Memorial University of Newfoundland (In Progress)
+- BSc in Computer Science (HONS)– Memorial University of Newfoundland (In Progress)
 
 ---
 
